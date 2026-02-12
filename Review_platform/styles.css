@@ -1,0 +1,266 @@
+/* ============================================
+   STYLES FOR INDEX.HTML - REVIEWHUB HOME PAGE
+   ============================================
+   This file contains all the styling (CSS) for the ReviewHub homepage.
+   CSS controls how things look: colors, sizes, layouts, spacing, etc.
+*/
+
+/* ROOT VARIABLES - Define reusable colors used throughout the page */
+:root {
+    /* Primary blue color used for buttons, links, and highlights */
+    --primary: #2563eb;
+    /* Light background color for the entire page */
+    --bg: #f8fafc;
+    /* White color used for cards and containers */
+    --card: #ffffff;
+    /* Dark text color for good readability */
+    --text: #1e293b;
+}
+
+/* ============================================
+   GENERAL BODY STYLES
+   ============================================ */
+body { 
+    /* Use Segoe UI font, or fall back to sans-serif if not available */
+    font-family: 'Segoe UI', sans-serif; 
+    /* Apply light background color from --bg variable */
+    background: var(--bg); 
+    /* Set text color to dark */
+    color: var(--text); 
+    /* Remove default margin around the page */
+    margin: 0; 
+}
+
+/* ============================================
+   NAVIGATION BAR STYLES
+   ============================================ */
+nav { 
+    /* Use flexbox to arrange items horizontally */
+    display: flex; 
+    /* Place items at the start and end (space between logo and button) */
+    justify-content: space-between; 
+    /* Vertically center align items */
+    align-items: center; 
+    /* Add space inside the navbar */
+    padding: 1rem 5%; 
+    /* White background for the navbar */
+    background: white; 
+    /* Add subtle shadow below navbar for depth */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+
+/* Logo styling */
+.logo { 
+    /* Make logo text larger and bold */
+    font-size: 1.5rem; 
+    font-weight: bold; 
+    /* Use primary blue color */
+    color: var(--primary); 
+}
+
+/* Login button styling */
+.login-btn { 
+    /* Blue background */
+    background: var(--primary); 
+    /* White text */
+    color: white; 
+    /* Remove default border */
+    border: none; 
+    /* Add padding inside the button */
+    padding: 8px 20px; 
+    /* Make button corners rounded */
+    border-radius: 20px; 
+    /* Show pointer cursor when hovering */
+    cursor: pointer; 
+}
+
+/* ============================================
+   HERO SECTION (Main banner with search)
+   ============================================ */
+.hero { 
+    /* Center all text in this section */
+    text-align: center; 
+    /* Add space inside the hero section */
+    padding: 60px 20px; 
+    /* White background */
+    background: white; 
+}
+
+/* Search container - holds the search box and results dropdown */
+.search-container { 
+    /* Position relative allows dropdown to position absolutely inside it */
+    position: relative; 
+    /* Maximum width of search box */
+    max-width: 600px; 
+    /* Center the search box on the page */
+    margin: 20px auto; 
+}
+
+/* Search input field styling */
+input[type="text"] { 
+    /* Make input full width of container */
+    width: 100%; 
+    /* Add padding inside the input */
+    padding: 15px 25px; 
+    /* Make corners rounded */
+    border-radius: 30px; 
+    /* Light gray border */
+    border: 2px solid #e2e8f0; 
+    /* Remove default browser outline */
+    outline: none; 
+    /* Normal text size */
+    font-size: 1rem; 
+    /* Use box-sizing to include padding in width calculation */
+    box-sizing: border-box;
+}
+
+/* ============================================
+   SEARCH RESULTS DROPDOWN STYLES
+   ============================================ */
+#search-results { 
+    /* Position dropdown absolutely within search-container */
+    position: absolute; 
+    /* Dropdown should be full width of search box */
+    width: 100%; 
+    /* White background for results list */
+    background: white; 
+    /* Rounded corners */
+    border-radius: 10px; 
+    /* Add shadow to make dropdown stand out */
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1); 
+    /* Stack dropdown above other content */
+    z-index: 10; 
+    /* Hide dropdown by default until user types */
+    display: none; 
+    /* Align text to left */
+    text-align: left;
+}
+
+/* Individual search result item styling */
+.result-item { 
+    /* Add padding inside each result */
+    padding: 12px 20px; 
+    /* Separating line between results */
+    border-bottom: 1px solid #f1f5f9; 
+    /* Show hand cursor to indicate clickable */
+    cursor: pointer; 
+}
+
+/* Hover effect for result items */
+.result-item:hover { 
+    /* Light hover background */
+    background: #f8fafc; 
+}
+
+/* ============================================
+   CATEGORIES SECTION
+   ============================================ */
+.categories { 
+    /* Arrange category cards horizontally */
+    display: flex; 
+    /* Center them on the page */
+    justify-content: center; 
+    /* Add space between each category */
+    gap: 40px; 
+    /* Add space around the section */
+    padding: 40px; 
+}
+
+/* Individual category card styling */
+.cat-card { 
+    /* Center text in each card */
+    text-align: center; 
+    /* Show hand cursor on hover */
+    cursor: pointer; 
+    /* Smooth animation when properties change */
+    transition: 0.3s; 
+}
+
+/* Hover effect for category cards */
+.cat-card:hover { 
+    /* Move card up 5px when hovering */
+    transform: translateY(-5px); 
+    /* Change text color to blue */
+    color: var(--primary); 
+}
+
+/* Icon box styling (where emoji/icons go) */
+.icon-box { 
+    /* Set fixed size */
+    width: 70px; 
+    height: 70px; 
+    /* White background */
+    background: white; 
+    /* Rounded corners */
+    border-radius: 15px; 
+    /* Flexbox to center emoji inside */
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    /* Emoji size */
+    font-size: 1.5rem; 
+    /* Subtle shadow */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+    /* Space below icon */
+    margin-bottom: 10px; 
+}
+
+/* ============================================
+   REVIEW FEED / GRID LAYOUT
+   ============================================ */
+.feed { 
+    /* Maximum width for the feed container */
+    max-width: 1000px; 
+    /* Center the feed on page */
+    margin: 0 auto; 
+    /* Add space around the feed */
+    padding: 20px; 
+    /* Use CSS Grid for responsive card layout */
+    display: grid; 
+    /* Create columns that automatically adjust - minimum 300px, expand to fill */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+    /* Space between grid items */
+    gap: 20px; 
+}
+
+/* ============================================
+   REVIEW CARD STYLES
+   ============================================ */
+.review-card { 
+    /* White background */
+    background: white; 
+    /* Rounded corners */
+    border-radius: 12px; 
+    /* Hide any content that overflows the card */
+    overflow: hidden; 
+    /* Subtle shadow for depth */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); 
+    /* Light border around card */
+    border: 1px solid #eee; 
+}
+
+/* Review card image styling */
+.review-img { 
+    /* Make image full width of card */
+    width: 100%; 
+    /* Fixed height for consistent look */
+    height: 180px; 
+    /* Light gray background if image doesn't load */
+    background: #ddd; 
+    /* Make image fill the space proportionally */
+    object-fit: cover; 
+}
+
+/* Review content section (text and info) */
+.review-content { 
+    /* Add padding inside the content area */
+    padding: 15px; 
+}
+
+/* Star rating styling */
+.stars { 
+    /* Gold/yellow color for stars */
+    color: #f59e0b; 
+    /* Space below stars */
+    margin-bottom: 5px; 
+}

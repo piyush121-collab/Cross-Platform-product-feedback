@@ -1,0 +1,172 @@
+/* ============================================
+   STYLES FOR LOGIN.HTML
+   ============================================
+   This file contains all the styling for the login page.
+   CSS makes the page look nice with colors, spacing, and layout.
+*/
+
+/* Root variables - shared colors */
+:root { 
+    /* Primary blue for interactive elements */
+    --primary: #2563eb; 
+    /* Light gray background */
+    --bg: #f8fafc; 
+}
+
+/* ============================================
+   BODY STYLING
+   ============================================ */
+body { 
+    /* Use this font family */
+    font-family: 'Segoe UI', sans-serif; 
+    /* Light gray background */
+    background: var(--bg); 
+    /* Use flexbox to center content */
+    display: flex; 
+    /* Center horizontally */
+    justify-content: center; 
+    /* Center vertically */
+    align-items: center; 
+    /* Take full height of the screen */
+    height: 100vh; 
+    /* Remove default page margin */
+    margin: 0; 
+}
+
+/* ============================================
+   LOGIN CARD STYLING
+   ============================================
+   The white box in the center that contains the login form.
+*/
+.login-card {
+    /* White background */
+    background: white;
+    /* Space inside the card */
+    padding: 40px;
+    /* Rounded corners */
+    border-radius: 16px;
+    /* Shadow to make card stand out */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    /* Full width on small screens */
+    width: 100%;
+    /* Maximum width so it's not too wide on large screens */
+    max-width: 400px;
+    /* Center text */
+    text-align: center;
+}
+
+/* ============================================
+   HEADING STYLING
+   ============================================ */
+h2 { 
+    /* Space below the heading */
+    margin-bottom: 10px; 
+    /* Dark color for text */
+    color: #1e293b; 
+}
+
+/* Paragraph styling (subheading text) */
+p { 
+    /* Gray color */
+    color: #64748b; 
+    /* Slightly smaller text */
+    font-size: 0.9rem; 
+    /* Space below paragraph */
+    margin-bottom: 30px; 
+}
+
+/* ============================================
+   FORM INPUT GROUPS
+   ============================================ */
+.input-group { 
+    /* Align content to the left */
+    text-align: left; 
+    /* Space between each input */
+    margin-bottom: 15px; 
+}
+
+/* Label styling (text above input boxes) */
+label { 
+    /* Show on its own line */
+    display: block; 
+    /* Smaller text */
+    font-size: 0.85rem; 
+    /* Bold text */
+    font-weight: 600; 
+    /* Space below label */
+    margin-bottom: 5px; 
+}
+
+/* Input field styling (email and password boxes) */
+input {
+    /* Full width of container */
+    width: 100%;
+    /* Space inside the input */
+    padding: 12px;
+    /* Light gray border */
+    border: 1px solid #e2e8f0;
+    /* Rounded corners */
+    border-radius: 8px;
+    /* Include padding in width calculation */
+    box-sizing: border-box;
+    /* Remove default browser outline */
+    outline: none;
+}
+
+/* Focus styling - what happens when user clicks in the input */
+input:focus { 
+    /* Change border to blue when focused */
+    border-color: var(--primary); 
+}
+
+/* ============================================
+   LOGIN BUTTON
+   ============================================ */
+.btn-login {
+    /* Full width of container */
+    width: 100%;
+    /* Blue background */
+    background: var(--primary);
+    /* White text */
+    color: white;
+    /* Space inside button */
+    padding: 12px;
+    /* No border */
+    border: none;
+    /* Rounded corners */
+    border-radius: 8px;
+    /* Bold text */
+    font-weight: bold;
+    /* Show pointer cursor on hover */
+    cursor: pointer;
+    /* Space above the button */
+    margin-top: 10px;
+}
+
+/* Hover effect for button */
+.btn-login:hover {
+    /* Slightly darker blue on hover */
+    background: #1d4ed8;
+}
+
+/* ============================================
+   BACK LINK STYLING
+   ============================================ */
+.back-link {
+    /* Show as block element (full width, new line) */
+    display: block;
+    /* Space above the link */
+    margin-top: 20px;
+    /* Smaller text */
+    font-size: 0.85rem;
+    /* Blue color to match brand */
+    color: var(--primary);
+    /* Remove underline from link */
+    text-decoration: none;
+}
+
+/* Hover effect for back link */
+.back-link:hover {
+    /* Add underline when hovering */
+    text-decoration: underline;
+}

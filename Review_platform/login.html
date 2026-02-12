@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         HTML HEAD SECTION - LOGIN PAGE
+         ============================================
+         This section contains metadata and links to external resources.
+         The head doesn't show on the page, but provides important info to the browser.
+    -->
+    
+    <!-- Tell browser to use UTF-8 character encoding (all languages) -->
+    <meta charset="UTF-8">
+    
+    <!-- Make page responsive and mobile-friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Title shown in browser tab -->
+    <title>Login | ReviewHub</title>
+    
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="login-styles.css">
+</head>
+
+<body>
+    <!-- ============================================
+         LOGIN CARD CONTAINER
+         ============================================
+         This is the white box in the center with the login form.
+    -->
+    <div class="login-card">
+        <!-- Welcome heading -->
+        <h2>Welcome Back</h2>
+        
+        <!-- Subheading text -->
+        <p>Login to share your latest product experience.</p>
+        
+        <!-- ============================================
+             LOGIN FORM
+             ============================================
+             HTML form that collects email and password from user.
+             When submitted, JavaScript handles it (see login-script.js)
+        -->
+        <form id="loginForm">
+            <!-- ============================================
+                 EMAIL INPUT GROUP
+                 ============================================
+            -->
+            <div class="input-group">
+                <!-- Label for email field -->
+                <label>Email Address</label>
+                <!-- Email input - 'required' means user must fill it -->
+                <input 
+                    type="email" 
+                    placeholder="name@company.com" 
+                    required
+                >
+            </div>
+            
+            <!-- ============================================
+                 PASSWORD INPUT GROUP
+                 ============================================
+            -->
+            <div class="input-group">
+                <!-- Label for password field -->
+                <label>Password</label>
+                <!-- Password input - 'required' means user must fill it -->
+                <!-- type="password" hides the text user types -->
+                <input 
+                    type="password" 
+                    placeholder="••••••••" 
+                    required
+                >
+            </div>
+            
+            <!-- Submit button - clicking this submits the form -->
+            <button type="submit" class="btn-login">Sign In</button>
+        </form>
+
+        <!-- Link to go back to home page -->
+        <a href="index.html" class="back-link">← Back to Reviews</a>
+    </div>
+
+    <!-- ============================================
+         LINK TO EXTERNAL JAVASCRIPT FILE
+         ============================================
+         This script tag loads our external JavaScript file.
+         It must be at the END of the body so HTML loads first.
+    -->
+    <script src="login-script.js"></script>
+</body>
+
+</html>

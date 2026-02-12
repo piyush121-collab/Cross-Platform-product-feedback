@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         HTML HEAD SECTION
+         ============================================
+         The <head> section contains metadata and links to external files.
+         It doesn't display on the page, but tells the browser important info.
+    -->
+    
+    <!-- Tell browser to use UTF-8 character encoding (supports all languages) -->
+    <meta charset="UTF-8">
+    
+    <!-- Make page responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Title that appears in browser tab -->
+    <title>ReviewHub | Find & Post Reviews</title>
+    
+    <!-- Link to external CSS file for page styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================
+         The bar at the top with logo and login button.
+    -->
+    <nav>
+        <!-- Logo on the left -->
+        <div class="logo">ReviewHub</div>
+        
+        <!-- Login button on the right -->
+        <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================
+         Main banner with title, search box, and categories.
+    -->
+    <section class="hero">
+        <!-- Main heading -->
+        <h1>What are you looking for today?</h1>
+        
+        <!-- Search box and results dropdown container -->
+        <div class="search-container">
+            <!-- Search input field that triggers handleSearch() as user types -->
+            <input 
+                type="text" 
+                id="search-bar" 
+                placeholder="Search for iPhone, Sony Headphones, ASUS..." 
+                onkeyup="handleSearch()"
+            >
+            <!-- This div will show search results when user types -->
+            <div id="search-results"></div>
+        </div>
+
+        <!-- ============================================
+             PRODUCT CATEGORIES
+             ============================================
+             Quick category buttons for browsing by type.
+        -->
+        <div class="categories">
+            <!-- Category 1: Laptops -->
+            <div class="cat-card">
+                <div class="icon-box">💻</div>
+                <span>Laptops</span>
+            </div>
+            
+            <!-- Category 2: Mobiles -->
+            <div class="cat-card">
+                <div class="icon-box">📱</div>
+                <span>Mobiles</span>
+            </div>
+            
+            <!-- Category 3: Headphones -->
+            <div class="cat-card">
+                <div class="icon-box">🎧</div>
+                <span>Headphones</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         REVIEW FEED
+         ============================================
+         This section will be filled with review cards by JavaScript.
+         Initially empty, reviews appear here when renderReviews() runs.
+    -->
+    <section class="feed" id="review-feed">
+        <!-- Reviews will be inserted here by JavaScript -->
+    </section>
+
+    <!-- ============================================
+         LINK TO EXTERNAL JAVASCRIPT FILE
+         ============================================
+         This script tag loads our external JavaScript file.
+         Must be at the END of body so HTML loads first.
+    -->
+    <script src="script.js"></script>
+</body>
+
+</html>
